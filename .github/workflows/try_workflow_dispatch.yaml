@@ -32,3 +32,11 @@ jobs:
     steps:
       - name: Print the input tag to STDOUT
         run: echo "The tags are ${{ inputs.tags }}"
+        
+  print_context:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          EVENT_CONTEXT: ${{ toJSON(github.event) }}
+        run: |
+          echo $EVENT_CONTEXT
