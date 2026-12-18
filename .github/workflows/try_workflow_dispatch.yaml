@@ -1,4 +1,4 @@
-name: try_workflow_dispatcy.yaml
+name: try_workflow_dispatch.yaml
 on:
   workflow_dispatch:
     inputs:
